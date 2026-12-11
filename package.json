@@ -1,0 +1,48 @@
+{
+  "name": "moreicons",
+  "version": "0.1.0",
+  "description": "1338 free SVG icons in Outline and Solid, as React components and plain SVG files.",
+  "license": "MIT",
+  "homepage": "https://moreicons.vercel.app",
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "icon-library",
+    "outline-icons",
+    "solid-icons",
+    "react-icons",
+    "tabler",
+    "shadcn",
+    "ui"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./icons.json": "./icons.json",
+    "./svg/*": "./svg/*"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "svg",
+    "icons.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
