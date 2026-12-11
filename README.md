@@ -51,7 +51,7 @@ Grab the icons straight from the website: every icon page has *Copy SVG*, which 
 
 ## More styles
 
-The website shows every icon in six styles. Outline and Solid are free and in this package. **MORE Icons Pro** adds Two-Tone, Duotone, Rounded and Sharp for every icon, plus 10,000+ Solar icons, for a one-time payment: [moreicons.vercel.app/pro](https://moreicons.vercel.app/pro?utm_source=github).
+The website has four styles on one grid. Outline and Solid are free and in this package. **MORE Icons Pro** adds Rounded and Duotone, plus 10,000+ Solar icons, for a one-time payment: [moreicons.vercel.app/pro](https://moreicons.vercel.app/pro?utm_source=github).
 
 ## License
 
