@@ -4,6 +4,13 @@
   "description": "1338 free SVG icons in Outline and Solid, as React components and plain SVG files.",
   "license": "MIT",
   "homepage": "https://moreicons.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raluev/moreicons-free.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raluev/moreicons-free/issues"
+  },
   "keywords": [
     "icons",
     "svg",
